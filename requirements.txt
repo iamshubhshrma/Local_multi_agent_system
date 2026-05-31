@@ -1,0 +1,12 @@
+# Multi-agent SLM pipeline — system dependencies.
+# Python 3.11+ required.
+
+# LLM transport: synchronous HTTP to Ollama's REST API.
+requests>=2.31,<3.0
+
+# Orchestration: stateful graph with conditional routing.
+langgraph>=0.2.0
+langchain-core>=0.3.0
+
+# Web frontend.
+streamlit>=1.35
